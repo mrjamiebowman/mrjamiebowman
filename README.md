@@ -1,6 +1,8 @@
-### Hi there I'm Mr. Jamie Bowman 👋
+### Hi there I'm mrjamiebowman 👋
 
-🔭 I'm a second generation .NET developer, love .NET, Azure, and Distributed Systems! Built my first website in 1996. I primarily work with financial technologies, cloud computing, Identity, with distributed systems in a cloud first environment.
+🔭 I'm a second generation .NET developer; my dad was a .NET developer. I built my first website in 1996. I primarily work with financial/e-commerce technologies, Identity, distributed systems in a cloud first environment.
+
+- 🌱 I’m currently learning, .NET Blazor, Hangfire, Next.js
 
 <!--
 **mrjamiebowman/mrjamiebowman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
