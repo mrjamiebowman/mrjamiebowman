@@ -1,8 +1,9 @@
 ### Hi there I'm mrjamiebowman 👋
 
-🔭 I'm a second generation .NET developer; my dad was a .NET developer. I built my first website in 1996. I primarily work with financial/e-commerce technologies, Identity, distributed systems in a cloud first environment.
+🔭 I'm a second generation .NET developer; my dad was a .NET developer. I built my first website in 1996. Building the Internet has been a passion of mine for many years. In the early days I built and maintained websites. Now, I primarily work with financial/e-commerce technologies, Identity, distributed systems in a cloud first modern environment.
 
-- 🌱 I’m currently learning, .NET Blazor, Hangfire, Next.js
+- 🌱 I'm currently learning, .NET Blazor, Hangfire, Next.js
+- ⚡ Fun fact: I don't C Sharp, I wear glasses.
 
 <!--
 **mrjamiebowman/mrjamiebowman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
