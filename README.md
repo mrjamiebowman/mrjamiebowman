@@ -2,7 +2,7 @@
 
 🔭 I'm a second generation .NET developer; my dad was a .NET developer. I built my first website in 1996. Building the Internet has been a passion of mine for many years. In the early days I built and maintained websites. Now, I primarily work with financial/e-commerce technologies, Identity, distributed systems (Kubernetes/Messaging) in a cloud native environments.
 
-- 🌱 I'm currently learning, .NET Blazor, Hangfire, Next.js
+- 🌱 I'm currently learning, .NET Blazor, Hangfire, Next.js, Distributed Systems and Cloud!
 - ⚡ Fun fact: I don't C Sharp, I wear glasses.
 
 <!--
