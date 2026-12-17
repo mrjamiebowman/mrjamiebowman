@@ -5,6 +5,10 @@
 - 🌱 I'm currently learning, .NET Blazor, Hangfire, Next.js, Distributed Systems and Cloud!
 - ⚡ Fun fact: I don't C Sharp, I wear glasses.
 
+I have my blog source code separate from my projects here.
+
+https://github.com/mrjamiebowman-blog
+
 <!--
 **mrjamiebowman/mrjamiebowman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
